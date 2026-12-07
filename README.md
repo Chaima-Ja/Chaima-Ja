@@ -17,7 +17,7 @@ Senior AI Engineer with **5+ years** designing, building, and deploying producti
 
 ### 💼 Experience
 
-**Senior Applied AI Engineer — Ampliwork** · Montreal · *Mar 2024 – Present*
+**Senior Applied AI Engineer — Ampliwork** · Montreal · *2026 – Present*
 - Lead end-to-end design and deployment of production agentic AI systems for a **Fortune 500** client.
 - Architect document **Cataloging & Mapping Agents** using LLMs, multi-agent workflows, RAG, tool calling, **MCP** and **A2A**.
 - Build evaluation & benchmarking pipelines for agent accuracy, reliability and consistency.
