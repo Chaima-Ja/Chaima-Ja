@@ -27,7 +27,7 @@ Senior AI Engineer with **5+ years** designing, building, and deploying producti
 - Delivered enterprise multi-agent solutions with **LangGraph** & **LangSmith**; production PoC cut task turnaround by **40%** and manual intervention by **30%**.
 - Built **LoRA fine-tuning** pipelines on Azure ML; ran workshops on agentic AI, evaluation and responsible AI.
 
-**Full-Stack AI Engineer — Beyond Camino** · Remote · *Nov 2024 – Aug 2026*
+**Senior Full-Stack AI Engineer — Beyond Camino** · Remote · *Nov 2024 – Aug 2026*
 - Designed the AI architecture and **RAG** pipelines for a platform with conversational AI assistants; reduced latency by **35%** via caching, async and streaming.
 
 **AI Engineer — SBAT** · Montreal · *Feb 2023 – Jun 2024*
